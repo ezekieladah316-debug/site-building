@@ -1,0 +1,274 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    font-family: Poppins;
+    background-image: linear-gradient(rgba(70, 41, 9, 0.7), rgba(70, 41, 9, 0.7)), url('flower.JPG');
+    min-height: 100vh;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 80px;
+}
+
+.navbar h2 {
+    font-size: 25px;
+    font-weight: 700px;
+    color: white;
+}
+
+.links {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.links a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}
+
+button {
+    padding: 10px 22px;
+    border-radius: 10px;
+    border: none;
+    color: black;
+}
+
+.text {
+    text-align: center;
+    margin-top: 15%;
+    line-height: -10px;
+}
+
+.text h1 {
+    color: white;
+    margin-bottom: 11px;
+    font-size: 40px;
+}
+
+.text p {
+    color: wheat;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.text a {
+    text-decoration: none;
+    font-size: 12px;
+    background-color: rgb(229, 222, 222);
+    padding: 10px 18px;
+    border-radius: 10px;
+}
+
+.text h2 {
+    text-align: center;
+    margin-top: 15px;
+    /* background-color: brown; */
+    padding: 20px 100px;
+    margin: 0px 300px;
+    border-radius: 12px;
+
+}
+
+.Project {
+    padding: 40px 100px;
+
+
+}
+
+.Project h3 {
+    text-align: center;
+    background-color: rgb(50, 141, 50), brown;
+    margin: 10px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: underline;
+    font-size: 30px;
+
+}
+
+.content {
+    display: flex;
+    /* background-color: blue; */
+    gap: 30px;
+    line-height: -10px;
+    box-shadow: 0 5px 7px;
+    background-image: linear-gradient(to bottom, rgb(104, 75, 75), rgb(109, 39, 39));
+
+}
+
+.content-box {
+    box-shadow: 0 1px 10px;
+    color: rgb(60, 187, 49);
+    padding: 30px 80px;
+    margin: 20px 50px;
+    color: white;
+}
+
+.icon {
+    text-align: center;
+    box-shadow: 0 1px 20px;
+    color: white;
+    color: bisque;
+    background-color: rgb(127, 119, 119);
+    border-radius: 50%;
+    margin-bottom: 16px;
+    /* padding: 10px 60px; */
+    width: 55px;
+    height: 50px;
+
+}
+
+.content-box h4 {
+    font-size: 17px;
+    background-color: darkslateblue;
+    padding: 5px;
+    border-radius: 7px;
+    margin-bottom: 7px;
+}
+
+.content-box p {
+    font-size: 14px;
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+.content-box h5 {
+    background-color: black;
+    padding: 10px;
+    width: 130px;
+    border-radius: 10px;
+}
+
+.sec2 {
+    display: flex;
+    margin-top: 50px;
+    gap: 30px;
+    box-shadow: 0 4px 8px;
+    color: burlywood;
+    padding: 40px 70px;
+}
+
+.content2 {
+    box-shadow: 0 4px 10px;
+    color: brown;
+    padding: 30px 100px;
+    margin: 20px;
+    border-radius: 15px;
+}
+
+.icon2 {
+    text-align: center;
+    margin-bottom: 10px;
+    margin: 20px 10px;
+    width: 40px;
+    height: 40px;
+    padding: 14px 30px;
+    color: chartreuse;
+    box-shadow: 0 1px 7px;
+    border-radius: 10px;
+}
+
+.content2 h4 {
+    color: black;
+    margin-bottom: 10px;
+}
+
+.content2 p {
+    color: black;
+    text-align: left;
+    background-color: burlywood;
+    margin: 20px px;
+    padding: 19px;
+    border-radius: 10px;
+}
+
+.content2 h5 {
+    margin-top: 10px;
+    text-decoration: underline;
+
+}
+
+.about {
+    /* display: flex; */
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+    padding: 60px 100px;
+    background-color: lemonchiffon;
+}
+
+/* .about h1{
+    margin-bottom: 20px;
+    text-align: center;
+    text-decoration: underline;
+}
+
+.image{
+    display: flex;
+    gap: 50px;
+}
+img{
+     border-radius: 50%;
+}
+
+.image p{
+    font-size: 20px;
+    text-align: left;
+} */
+.maincon {
+    padding: 80px 100px;
+    background-color: blanchedalmond;
+
+}
+
+.maincon h1 {
+    font-size: 40px;
+    text-align: center;
+    text-decoration: underline;
+}
+
+.conn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin-top: 30px;
+}
+
+.image img {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.w {
+    max-width: 400px;
+}
+
+
+.w p {
+    font-size: 15px;
+    margin-top: 10px;
+    margin-bottom: 35px;
+
+}
+.w a{
+    text-decoration: none;
+   background-color: blue;
+   padding: 10px 20px;
+   color: white;
+   border-radius: 10px;
+   
+}
